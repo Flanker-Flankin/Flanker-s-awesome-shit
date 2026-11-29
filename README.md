@@ -3,4 +3,4 @@
 
 
 
-https://pin.it/1ZHjDl4WK
+hey i really wanna add cool shit here but i just dont feel like it, pal.
